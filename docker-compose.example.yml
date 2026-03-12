@@ -1,12 +1,12 @@
 # Docker Compose Configuration Example
-# 
+#
 # INSTRUCTIONS:
 # 1. Copy this file: cp docker-compose.example.yml docker-compose.yml
 # 2. Copy environment file: cp .env.example .env
 # 3. Edit .env and change ALL passwords and secrets
 # 4. Run: docker-compose up -d
 #
-# SECURITY WARNING: 
+# SECURITY WARNING:
 # - Never commit docker-compose.yml if you add sensitive data
 # - Always use .env file for sensitive values
 
